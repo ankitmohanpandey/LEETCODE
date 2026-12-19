@@ -25,6 +25,7 @@ Happy Coding! 🚀
 | [0189-rotate-array](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0268-missing-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ankitmohanpandey/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ankitmohanpandey/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ankitmohanpandey/LEETCODE/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/ankitmohanpandey/LEETCODE/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3525-find-x-value-of-array-ii](https://github.com/ankitmohanpandey/LEETCODE/tree/master/3525-find-x-value-of-array-ii) |
@@ -58,6 +59,7 @@ Happy Coding! 🚀
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0189-rotate-array](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0189-rotate-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ankitmohanpandey/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ankitmohanpandey/LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Binary Search
 |  |
@@ -90,6 +92,7 @@ Happy Coding! 🚀
 | [0940-distinct-subsequences-ii](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0940-distinct-subsequences-ii) |
 | [1096-brace-expansion-ii](https://github.com/ankitmohanpandey/LEETCODE/tree/master/1096-brace-expansion-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ankitmohanpandey/LEETCODE/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ankitmohanpandey/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ankitmohanpandey/LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Sliding Window
 |  |
