@@ -45,6 +45,7 @@ Happy Coding! 🚀
 | ------- |
 | [0009-palindrome-number](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0029-divide-two-integers) |
+| [0069-sqrtx](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0268-missing-number) |
 | [0836-rectangle-overlap](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0836-rectangle-overlap) |
@@ -64,6 +65,7 @@ Happy Coding! 🚀
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0268-missing-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ankitmohanpandey/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/ankitmohanpandey/LEETCODE/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -180,4 +182,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ankitmohanpandey/LEETCODE/tree/master/2778-sum-of-squares-of-special-elements) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ankitmohanpandey/LEETCODE/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
